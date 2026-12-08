@@ -9,6 +9,16 @@
       "source": "/",
       "destination": "/tokyo/shinjuku-sanchome/",
       "permanent": false
+    },
+    {
+      "source": "/osaka/higashi-shinsaibashi",
+      "destination": "https://halal-food-wagyu.com/osaka/shinsaibashi/",
+      "permanent": true
+    },
+    {
+      "source": "/osaka/higashi-shinsaibashi/:path*",
+      "destination": "https://halal-food-wagyu.com/osaka/shinsaibashi/",
+      "permanent": true
     }
   ],
   "headers": [

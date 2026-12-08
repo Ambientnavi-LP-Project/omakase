@@ -31,8 +31,6 @@
 - https://japan-omakase.wagyu-sushi.com/tokyo/shinjuku-sanchome/test-b-sushi/
 - https://japan-omakase.wagyu-sushi.com/tokyo/shinjuku-sanchome/test-b-wagyu/
 
-祇園・東心斎橋も同じ4パターンが `/kyoto/gion/test-a-sushi/` `/osaka/higashi-shinsaibashi/test-b-wagyu/` のように生成されます（計12ページ）。
-
 言語指定：`?lang=en` / `?lang=zhs` / `?lang=zht` / `?lang=ko` / `?lang=id`
 
 すべて noindex + canonical（本番URL）付きです。
