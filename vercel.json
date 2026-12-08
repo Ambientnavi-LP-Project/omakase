@@ -19,6 +19,36 @@
       "source": "/osaka/higashi-shinsaibashi/:path*",
       "destination": "https://halal-food-wagyu.com/osaka/shinsaibashi/",
       "permanent": true
+    },
+    {
+      "source": "/tokyo/tsukiji",
+      "destination": "https://steak.halal-food-wagyu.com/tokyo/higashi-ginza/",
+      "permanent": true
+    },
+    {
+      "source": "/tokyo/tsukiji/:path*",
+      "destination": "https://steak.halal-food-wagyu.com/tokyo/higashi-ginza/",
+      "permanent": true
+    },
+    {
+      "source": "/kyoto/gion",
+      "destination": "https://steak.halal-food-wagyu.com/kyoto/nishikiichiba/",
+      "permanent": true
+    },
+    {
+      "source": "/kyoto/gion/:path*",
+      "destination": "https://steak.halal-food-wagyu.com/kyoto/nishikiichiba/",
+      "permanent": true
+    },
+    {
+      "source": "/tokyo/asakusa-kominka",
+      "destination": "https://steak.halal-food-wagyu.com/tokyo/asakusa/",
+      "permanent": true
+    },
+    {
+      "source": "/tokyo/asakusa-kominka/:path*",
+      "destination": "https://steak.halal-food-wagyu.com/tokyo/asakusa/",
+      "permanent": true
     }
   ],
   "headers": [
