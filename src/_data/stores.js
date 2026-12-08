@@ -51,51 +51,6 @@ const FORM_DEFAULT = {
 const STORES = [
 
   // ============================================================
-  // 4. 東心斎橋店(大阪)
-  // ============================================================
-  {
-    region: "osaka",
-    slug: "higashi-shinsaibashi",
-    hide_prices: true,   // 新宿三丁目と同じく全LPで価格非表示
-    same_day_reserve: false,
-    time_slots: ['11:00','13:00','15:00','17:00','19:00','21:00'],
-    max_guests: 15,
-    stations: [ { name: 'Nagahoribashi Sta.', line: 'Sakaisuji / Nagahori-Tsurumiryokuchi', min: 4 }, { name: 'Shinsaibashi Sta.', line: 'Midosuji / Nagahori-Tsurumiryokuchi', min: 5 }, { name: 'Namba Sta.', line: 'Midosuji / Yotsubashi / Sennichimae', min: 12 } ],
-
-    name_full_en: "Osaka Omakase Sushi & Wagyu Steak Halal Dotonbori Restaurant 大阪寿司和牛餐厅",
-    // 寿司特化LP(/sushi/)でだけ使う店名
-    name_full_en_sushi: "Osaka Omakase Sushi Dotonbori Japanese food Restaurant 大阪寿司餐厅",
-    name_short: "Omakase Wagyu&Sushi — Higashi-Shinsaibashi",
-    name_jp: "Omakase Wagyu&Sushi 東心斎橋店",
-    name_zh: "",
-
-    city: "Higashi-Shinsaibashi, Osaka",
-    region_label: "Higashi-Shinsaibashi · Osaka",
-    station_en: "Shinsaibashi Station",
-    address_jp_line1: "大阪府大阪市中央区東心斎橋１丁目１８−６ ギャラリービルディング ４Ｆ",
-    address_en_line1: "1-18-6 Higashi-Shinsaibashi, Chuo-ku, Osaka, Gallery Bldg. 4F",
-    address_postal: "542-0083",
-
-    tel_display: "090-4467-3409",
-    tel_raw: "+819044673409",
-
-    hours: "11:00 – 23:00",
-    hours_note: "Open Daily",
-
-    reserve_system: "tablecheck",
-    tablecheck_url: "TBD",   // TableCheck廃止（2026-11-27）→ "TBD" で全CTAが電話モーダルになる
-    form_config: FORM_DEFAULT,
-
-    maps_link: "https://maps.app.goo.gl/bG1aGxzCi2PACLFVA",
-
-    rating: "4.8",
-    rating_count: "100+",
-    rating_source: "Google reviews",
-
-    maps_embed: "https://www.google.com/maps?q=Osaka+Omakase+Sushi+%26+Wagyu+Steak+Halal+Dotonbori+Restaurant&output=embed"
-  },
-
-  // ============================================================
   // 5. 新宿三丁目店(東京)  ← フォーム予約(EmailJS)・工事休業あり
   // ============================================================
   {
