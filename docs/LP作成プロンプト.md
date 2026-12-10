@@ -67,7 +67,7 @@ CSSは `button.cta` のようなタグ名指定を避け、`.cta` のように�
 ## ルール2  TableCheckのURLにUTMパラメータを付けない
 
 ```
-✅ https://www.tablecheck.com/en/halal-wagyu-shinjuku-5w-tokyo/reserve/message
+✅ https://www.tablecheck.com/en/omakase-shinjuku-sanchome/reserve/message
 ❌ https://www.tablecheck.com/en/.../reserve/message?utm_source=lp-wagyu&utm_medium=referral
 ❌ https://www.tablecheck.com/en/.../reserve/message?utm_content=lp_cta
 ```
