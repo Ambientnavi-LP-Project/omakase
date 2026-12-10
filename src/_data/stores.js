@@ -56,7 +56,7 @@ const STORES = [
   {
     region: "tokyo",
     slug: "shinjuku-sanchome",
-    tablecheck_widget_id: "halal-wagyu-shinjuku-5w-tokyo", // TableCheck予約ウィジェット。埋め込み予約セクションを出す。
+    tablecheck_widget_id: "omakase-shinjuku-sanchome", // TableCheck予約ウィジェット。埋め込み予約セクションを出す。
     hide_prices: true,   // 全LPで価格非表示
     same_day_reserve: true,
     projection_mapping: true,
@@ -87,7 +87,7 @@ const STORES = [
 
     // ▼ この店はフォーム予約のまま。"tablecheck" に変えるだけでURL予約に切替可能。
     reserve_system: "tablecheck",   // "tablecheck" | "form"
-    tablecheck_url: "https://www.tablecheck.com/en/halal-wagyu-shinjuku-5w-tokyo/reserve/message",
+    tablecheck_url: "https://www.tablecheck.com/en/omakase-shinjuku-sanchome/reserve/message",
     form_config: {
       ...FORM_DEFAULT,
       // 店舗工事のため休業(YYYY-MM-DD)
