@@ -81,6 +81,9 @@ const STORES = [
 
     tel_display: "070-3524-8272",
     tel_raw: "+817035248272",
+    // 和牛LP(/wagyu/)だけステーキ訴求のGBと同じ番号を出す（広告の電話番号アセットの確認に使われるため。寿司GBは上の番号）
+    tel_wagyu_display: "090-8886-3368",
+    tel_wagyu_raw: "+819088863368",
 
     hours: "11:00 – 23:00",
     hours_note: "Open Daily",
@@ -203,7 +206,9 @@ const _wagyuAll = STORES
     channel_id: "wagyu",
     channel_suffix: "wagyu/",
     channel_utm_source: "lp-wagyu",
-    theme: "wagyu"
+    theme: "wagyu",
+    // 和牛LP専用の電話番号があれば差し替える（ステーキ訴求のGBの番号）
+    ...(s.tel_wagyu_display ? { tel_display: s.tel_wagyu_display, tel_raw: s.tel_wagyu_raw } : {})
   }));
 const pagesWagyu   = _wagyuAll.filter(p => !V2_STORES.includes(p.slug));
 const pagesWagyuV2 = _wagyuAll.filter(p =>  V2_STORES.includes(p.slug));
