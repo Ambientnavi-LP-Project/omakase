@@ -58,6 +58,8 @@ const STORES = [
     slug: "shinjuku-sanchome",
     tablecheck_widget_id: "omakase-shinjuku-sanchome", // TableCheck予約ウィジェット。埋め込み予約セクションを出す。
     hide_prices: true,   // 全LPで価格非表示
+    force_prices: true,  // ただし新デザイン(v2)とコース一覧ページだけは価格を出す（TableCheckで価格提示が始まったため、期待値を合わせる）
+    reserve_terms: true, // 予約欄・コース一覧の下に「1名あたり・税抜／カード登録必須／キャンセル料」の注記を出す
     same_day_reserve: true,
     projection_mapping: true,
     time_slots: ['13:00','15:00','17:00','19:00','21:00'],
