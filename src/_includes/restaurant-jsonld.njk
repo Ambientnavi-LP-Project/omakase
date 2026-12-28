@@ -1,0 +1,44 @@
+{#- 検索エンジン・AI向けの店舗情報（構造化データ）。店舗データから自動で作る。
+    評価（rating）は自己申告の口コミ扱いになるため入れない。 -#}
+{%- macro _hhmm(v) -%}{%- set p = (v | trim).split(':') -%}{%- set h = (p[0] | int) -%}{%- if h >= 24 %}{% set h = h - 24 %}{% endif -%}{{ ('0' + h) if h < 10 else h }}:{{ p[1] or '00' }}{%- endmacro -%}
+{%- set _name = store.name_full_en or store.name_full or store.name -%}
+{%- set _tel = store.tel_raw or '' -%}{%- if _tel and _tel[0] != '+' %}{% set _tel = '+' + _tel %}{% endif -%}
+{%- set _h = (store.hours or '') | replace('—','-') | replace('–','-') | replace('~','-') -%}
+{%- set _hp = _h.split('-') -%}
+{%- set _open = store.opens or (_hp[0] if _hp.length == 2 else '') -%}
+{%- set _close = store.closes or (_hp[1] if _hp.length == 2 else '') -%}
+{%- set _addr = store.address_en or store.address_en_line1 -%}
+{%- set _url = 'https://' + LD_DOMAIN + '/' + store.region + '/' + store.slug + '/' -%}
+{%- if not LD_NO_CANON %}
+<link rel="canonical" href="{{ _url }}">{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": {{ _name | dump | safe }},
+  "url": "{{ _url }}",
+  {%- if _tel %}
+  "telephone": "{{ _tel }}",{% endif %}
+  {%- if _addr %}
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": {{ _addr | dump | safe }},
+    {%- if store.address_postal %}
+    "postalCode": {{ (store.address_postal | replace(r/[^0-9\-]/g, "")) | dump | safe }},{% endif %}
+    "addressCountry": "{{ store.address_country or 'JP' }}"
+  },{% endif %}
+  {%- if store.geo_lat and store.geo_lng %}
+  "geo": { "@type": "GeoCoordinates", "latitude": {{ store.geo_lat }}, "longitude": {{ store.geo_lng }} },{% endif %}
+  {%- if store.maps_link %}
+  "hasMap": {{ store.maps_link | dump | safe }},{% endif %}
+  {%- if _open and _close %}
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "{{ _hhmm(_open) }}",
+    "closes": "{{ _hhmm(_close) }}"
+  }],{% endif %}
+  "servesCuisine": {{ (LD_CUISINE) | dump | safe }},
+  "acceptsReservations": true
+}
+</script>
