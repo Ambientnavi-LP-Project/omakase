@@ -497,6 +497,7 @@ footer{background:var(--navy-3);padding:clamp(56px,8vw,110px) 0 clamp(30px,4vw,5
 .ft-bar{margin-top:clamp(38px,5vw,66px);padding-top:22px;border-top:1px solid var(--line);
   display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-family:var(--body);font-size:12px;letter-spacing:.1em;color:var(--w-f);}
 </style>
+{% set LD_DOMAIN = "japan-omakase.wagyu-sushi.com" %}{% set LD_CUISINE = ["Japanese","Sushi","Wagyu"] %}{% set LD_NO_CANON = true %}{% include "restaurant-jsonld.njk" %}
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TJKTLQJ6" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
